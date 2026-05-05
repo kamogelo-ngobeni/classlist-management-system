@@ -1,0 +1,30 @@
+package za.ac.tut.web;
+
+import java.io.IOException;
+import javax.ejb.EJB;
+import javax.servlet.RequestDispatcher;
+import javax.servlet.ServletException;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+import za.ac.tut.model.bl.StudentFacadeLocal;
+import za.ac.tut.model.entity.Student;
+
+/**
+ * @author MemaniV
+ */
+public class GetStudentServlet extends HttpServlet {
+    @EJB StudentFacadeLocal sfl;
+
+    @Override
+    protected void doPost(HttpServletRequest request, HttpServletResponse response)
+            throws ServletException, IOException {
+        Long studno = Long.parseLong(request.getParameter("studno"));
+
+        Student student = sfl.find(studno);
+        request.setAttribute("student", student);
+
+        RequestDispatcher disp = request.getRequestDispatcher("edit_student.jsp");
+        disp.forward(request, response);
+    }
+}

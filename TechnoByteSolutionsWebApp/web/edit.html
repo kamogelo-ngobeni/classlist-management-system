@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Get Student to Edit Page</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Get student to edit</h1>
+        <p>
+            Please provide student number below:
+        </p>
+        <form action="GetStudentServlet.do" method="POST">
+            <table>
+                <tr>
+                    <td>Student number:</td>
+                    <td><input type="text" name="studno" required=""/></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="submit" value="GET STUDENT" /></td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>

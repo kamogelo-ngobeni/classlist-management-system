@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Get Classlist Per Age Group Page</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Get Classlist Per Age Group</h1>
+        <p>
+            Please provide the following information:
+        </p>
+        <form action="GetClasslistPerAgeGroupServlet.do" method="POST">
+            <table>
+                <tr>
+                    <td>Minimum age:</td>
+                    <td><input type="text" name="min_age" required=""/></td>
+                </tr>
+                <tr>
+                    <td>Maximum age:</td>
+                    <td><input type="text" name="max_age" required=""/></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="submit" value="GET CLASSLIST" /></td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>

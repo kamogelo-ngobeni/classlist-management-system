@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/index.html</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/src/java/za/ac/tut/web/RemoveStudentServlet.java</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/edit_outcome.jsp</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/login_error.jsp</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/remove_outcome.jsp</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/get_class_composition.html</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/get_classlist_outcome.jsp</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/find.html</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/add_outcome.jsp</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/src/java/za/ac/tut/web/FindStudentServlet.java</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/find_outcome.jsp</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/login.jsp</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/get_classlist_per_age_outcome.jsp</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/count.html</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/get_classlist.html</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/src/java/za/ac/tut/web/GetClassCompositionServlet.java</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/get_class_count_outcome.jsp</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/add.html</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/src/java/za/ac/tut/web/AddStudentServlet.java</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/edit.html</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/menu.html</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/edit_student.jsp</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/src/java/za/ac/tut/web/GetClasslistServlet.java</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/get_class_per_age_group.html</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/src/java/za/ac/tut/web/GetStudentServlet.java</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/WEB-INF/glassfish-web.xml</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/remove.html</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/src/java/za/ac/tut/web/GetClasslistPerAgeGroupServlet.java</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/web/get_class_composition_outcome.jsp</file>
+            <file>file:/C:/Users/kamog/OneDrive/Documents/NetBeansProjects/TechnoByteSolutionsWebApp/src/java/za/ac/tut/web/EditStudentServlet.java</file>
+        </group>
+    </open-files>
+</project-private>
